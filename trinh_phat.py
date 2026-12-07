@@ -12,7 +12,6 @@ class Player:
         self.current = None
 
     def add_last(self, code):
-        # Thêm bài hát vào cuối danh sách.
         node = Node(code)
         if self.tail is None:
             self.head = node
@@ -23,7 +22,6 @@ class Player:
             self.tail = node
 
     def play_first(self):
-        # Phát bài đầu tiên nếu danh sách không rỗng.
         if self.head is None:
             self.current = None
             return "Danh sách phát đang trống."
@@ -32,7 +30,6 @@ class Player:
         return "Đang phát: " + self.current.value
 
     def next_song(self):
-        # Chuyển sang bài kế tiếp nếu có thể.
         if self.current is None:
             return "Chưa phát bài nào."
 
@@ -43,7 +40,6 @@ class Player:
         return "Đang phát: " + self.current.value
 
     def prev_song(self):
-        # Quay lại bài trước nếu có thể.
         if self.current is None:
             return "Chưa phát bài nào."
 
